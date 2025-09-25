@@ -1,3 +1,5 @@
 "# BMA Alumni Management System" 
 "" 
 "This repo will manage alumni, funds and events." 
+""
+"Update from sayeedR63: user registration module development started." 
